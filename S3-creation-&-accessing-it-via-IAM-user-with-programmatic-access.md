@@ -3,7 +3,7 @@
 
 In Amazon Web Services (AWS), an S3 bucket refers to a storage resource that allows you to store and retrieve data. S3 stands for Simple Storage Service, and it is a highly scalable and durable object storage service provided by AWS.
 
-**Here are some key features and characteristics of S3 buckets:**
+Here are some key features and characteristics of S3 buckets:
 ---
 * **Object Storage:** S3 buckets are used to store objects, which can be files of any type or size. Each object is identified by a unique key (which includes the file name) within the bucket.
 
