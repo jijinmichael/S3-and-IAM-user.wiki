@@ -1,7 +1,4 @@
-# S3 creation & accessing it via IAM user with programmatic access
-
-
-## Simple Storage Service(S3)
+# Simple Storage Service(S3)
 
 
 In Amazon Web Services (AWS), an S3 bucket refers to a storage resource that allows you to store and retrieve data. S3 stands for Simple Storage Service, and it is a highly scalable and durable object storage service provided by AWS.
