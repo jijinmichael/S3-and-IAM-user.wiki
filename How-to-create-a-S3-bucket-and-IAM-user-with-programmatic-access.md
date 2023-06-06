@@ -81,6 +81,16 @@ $aws s3 ls
 2023-06-05 18:19:49 mysite.jijinmichael.online
 2023-06-06 20:35:25 test.jijin.online
 ```
+Accessing the created bucket.
+```
+$aws s3 ls s3://test.jijin.online
+2023-06-06 20:47:17      45940 blog-3-370x270.jpg
+2023-06-06 20:47:18      52229 blog-6-370x270.jpg
+2023-06-06 20:47:18     229319 blog-image-fullscren-1-1920x700.jpg
+2023-06-06 20:47:19      61873 offer-2-370x270.jpg
+2023-06-06 20:47:20      43553 offer-4-370x270.jpg
+2023-06-06 20:47:19      74693 offer-6-370x270.jpg
+```
 
 
 
