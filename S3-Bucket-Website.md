@@ -36,11 +36,9 @@ And add a bucket policy that allows public read access to the objects. Here's an
 
 We need to map the bucket name to the Route53. Go to Route53 >> DNS management >> Hosted zone >> Select the domain >> Create a record.
 
-<p align="center">
-<img src="https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/f4e347a0-4505-4d8c-8b7a-8ba24df21c41></p>
+![image](https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/0a4d0d66-0812-4599-bb87-5c4652bbd4f8)
 
-
-
+Now you can access the site via the URL.
 
 
 
