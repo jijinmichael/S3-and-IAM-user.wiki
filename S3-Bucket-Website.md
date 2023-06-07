@@ -34,6 +34,12 @@ And add a bucket policy that allows public read access to the objects. Here's an
 <p align="center">
 <img src="https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/192919a5-5e07-4c0d-917c-fd2946d73855"></p>
 
+<p align="center">
+<img src="https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/f4e347a0-4505-4d8c-8b7a-8ba24df21c41></p>
+
+Now you can access the site via URL http://your site name.
+
+
 
 
 
