@@ -37,6 +37,8 @@ Here I'm using JSON editor. This option allows you to write the policy in JSON f
 <p align="center">
 <img src="https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/0972dd2d-51ff-43a4-b27a-e6c917806a2a"></p>
 
+#### Granting permissions to the bucket named alex.jijin.online for the user Alex
+
 <p align="center">
 <img src="https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/dd0296f7-aa52-41db-8d5b-7b532a6b7087"></p>
 
