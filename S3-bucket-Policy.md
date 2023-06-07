@@ -47,5 +47,57 @@ Now I'm removing the access of the alex user to the bucket alex.jijin.online whi
 [Granting permissions to the bucket named alex.jijin.online for the user Alex](https://github.com/jijinmichael/S3-and-IAM-user/wiki/Custom-IAM-user-Policies#granting-permissions-to-the-bucket-named-alexjijinonline-for-the-user-alex)
 
 
+Let's create a bucket policy for the bucket named alex.jijin.online to the user named alex.
 
+**Please note** that Bucket policies allow you to define granular access controls at the bucket level. Bucket policies support cross-account access, allowing you to grant permissions to users, groups, or roles from other AWS accounts. This is particularly useful when collaborating with external teams or sharing data between different accounts while maintaining control over the level of access provided.
 
+To create an S3 bucket policy, you can follow these steps:
+---
+
+1. Open the Amazon S3 console: Go to the AWS Management Console (https://console.aws.amazon.com/), navigate to the S3 service, and open the S3 console.
+
+2. Select the desired bucket: From the list of buckets in the S3 console, click on the name of the bucket for which you want to create a policy.
+
+3. Open the bucket's properties: Once inside the bucket, click on the "Properties" tab.
+
+4. Access the bucket policy editor: Scroll down to the "Permissions" section and click on the "Bucket Policy" button. This will open the bucket policy editor.
+
+5. Define the bucket policy: In the bucket policy editor, you can enter or paste your JSON-formatted policy. Ensure that your policy is valid JSON syntax. Here's an example of a simple bucket policy:
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::518862968171:user/alex"
+            },
+            "Action": "s3:*",
+            "Resource": [
+                "arn:aws:s3:::alex.jijin.online",
+                "arn:aws:s3:::alex.jijin.online/*"
+            ]
+        }
+    ]
+}
+```
+<p align="center">
+<img src="https://github.com/jijinmichael/S3-and-IAM-user/assets/134680540/867d8fbf-57e7-45fe-9ae6-05c682b817f5"></p>
+
+6. Validate and save the policy: After entering your bucket policy, click on the "Save" button to validate and save the policy. The S3 console will check the policy syntax and display any errors or warnings if found.
+
+7. Review and test the policy: Once saved, review the policy to ensure it meets your requirements. You can also test the policy by attempting to access objects or perform actions according to the defined permissions.
+
+Now the user named Alex can access the alex.jijin.online bucket.
+```
+#aws s3 ls s3://alex.jijin.online --profile=alex
+2023-06-06 18:04:49      45940 blog-3-370x270.jpg
+2023-06-06 17:59:28      52229 blog-6-370x270.jpg
+2023-06-06 17:38:51     229319 blog-image-fullscren-1-1920x700.jpg
+2023-06-05 17:48:26          0 linux.txt
+2023-06-06 17:38:22      61873 offer-2-370x270.jpg
+2023-06-06 18:09:43      43553 offer-4-370x270.jpg
+2023-06-06 17:53:30      74693 offer-6-370x270.jpg
+2023-06-06 17:53:30     160188 slider-image-2-1920x600.jpg
+2023-06-06 17:58:32      26584 team_05.jpg
+```
