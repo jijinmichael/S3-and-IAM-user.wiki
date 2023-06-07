@@ -42,4 +42,10 @@ Let's break down this example:
 
 * **Resource:** Specifies the Amazon Resource Name (ARN) of the bucket or objects to which the policy applies. "arn:aws:s3:::your-bucket-name/*" allows access to all objects in the bucket.
 
+Now I'm removing the access of the alex user to the bucket alex.jijin.online which is granted in the following link.
+
+[Granting permissions to the bucket named alex.jijin.online for the user Alex](https://github.com/jijinmichael/S3-and-IAM-user/wiki/Custom-IAM-user-Policies#granting-permissions-to-the-bucket-named-alexjijinonline-for-the-user-alex)
+
+
+
 
