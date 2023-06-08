@@ -40,5 +40,5 @@ We need to map the bucket name to the Route53. Go to Route53 >> DNS management >
 
 Now you can access the site via the URL.
 
-
+Hope the blog is helpful ! 
 
