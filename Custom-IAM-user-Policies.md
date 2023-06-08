@@ -13,6 +13,8 @@ An error occurred (AccessDenied) when calling the ListBuckets operation: Access 
 ```
 Let us see that how we can grant access to the user named alex to the bucket named alex.jijin.online.
 
+Hope the blog is helpful ! 
+
 Here's an overview of how you can create custom IAM user policies:
 ---
 1. Sign in to the AWS Management Console and open the IAM console.
