@@ -1,4 +1,4 @@
-1. [[Custom IAM user Policies](https://github.com/jijinmichael/S3-and-IAM-user/wiki/Custom-IAM-user-Policies)
+1. [Custom IAM user Policies](https://github.com/jijinmichael/S3-and-IAM-user/wiki/Custom-IAM-user-Policies)
 
 2. [How to create a S3 bucket and IAM user with programmatic access](https://github.com/jijinmichael/S3-and-IAM-user/wiki/How-to-create-a-S3-bucket-and-IAM-user-with-programmatic-access)
 
